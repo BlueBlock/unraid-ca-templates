@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<CommunityApplications>
+  <Profile>Maintainer of lightweight, self-hosted homelab and infrastructure containers for Unraid, including dell-multi-fan-controller for Dell PowerEdge iDRAC fleets.</Profile>
+  <Icon>https://raw.githubusercontent.com/BlueBlock/dell-multi-fan-controller/main/docs/images/icon.png</Icon>
+  <WebPage>https://github.com/BlueBlock/unraid-ca-templates</WebPage>
+</CommunityApplications>
