@@ -4,7 +4,7 @@ Official Unraid Community Applications (CA) Docker templates maintained by [Blue
 
 ## Available Templates
 
-- **[dell-multi-fan-controller](https://github.com/BlueBlock/dell-multi-fan-controller)** (`templates/dell-multi-fan-controller.xml`) — Lightweight single-container Rust + `ipmitool` fan controller for Dell PowerEdge iDRAC fleets with an embedded Web UI, First-Time Setup mode, Prometheus `/metrics`, and Home Assistant MQTT Auto-Discovery.
+- **[dell-multi-fan-controller](https://github.com/BlueBlock/dell-multi-fan-controller)** (`templates/dell-multi-fan-controller.xml`) — Lightweight single-container Rust + `ipmitool` fan controller for Dell PowerEdge iDRAC fleets with an embedded Web UI, interactive First-Time Setup Wizard & Settings UI (with write-only `.secrets/` and auto-created least-privilege iDRAC accounts), Prometheus `/metrics`, and Home Assistant MQTT Auto-Discovery.
 
 ## Support
 
